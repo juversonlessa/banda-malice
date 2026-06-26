@@ -1,0 +1,28 @@
+SITE — BANDA MALICE (protótipo)
+================================
+
+CONTEÚDO
+  index.html   → o site inteiro em UM arquivo (HTML + CSS + JS + imagens já embutidos)
+
+COMO COLOCAR NO AR
+  • É um site estático. Basta hospedar o index.html em qualquer servidor/host
+    (Vercel, Netlify, GitHub Pages, Hostinger, S3, Apache/Nginx, etc).
+  • Não precisa de build, banco de dados ou backend. Abrir o index.html já funciona.
+  • Para um domínio próprio, aponte o domínio para a pasta que contém o index.html.
+
+O QUE AINDA É PROVISÓRIO (substituir antes de publicar de verdade)
+  • Fotos: capa do álbum, fotos da banda e dos integrantes, singles
+    (no protótipo aparecem placeholders "IMAGEM/CAPA/FOTO").
+  • Textos: história da banda, instrumentos/nomes dos integrantes.
+  • Agenda: datas, locais e links de ingresso reais.
+  • Links: Spotify/Apple/Deezer, e-mail e WhatsApp de booking.
+  • Formulário de contato: hoje só exibe um aviso. Conectar a um serviço de e-mail
+    (Formspree, Web3Forms) ou a um endpoint do backend para receber as mensagens.
+
+OBSERVAÇÕES TÉCNICAS
+  • Responsivo (desktop e celular).
+  • Animações de entrada no scroll, parallax no topo, faixa deslizante e equalizer.
+  • Respeita "reduzir movimento" do sistema (acessibilidade).
+  • Clipe do YouTube incorporado na seção Discografia.
+
+Protótipo gerado em 26/06/2026.

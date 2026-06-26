@@ -1,0 +1,37 @@
+*{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  body{ margin:0; background:#08080a; color:#ededed; font-family:'Barlow',system-ui,sans-serif; --accent:#e01717; --accent-deep:#7a0d0d; -webkit-font-smoothing:antialiased; }
+  ::selection{ background:#e01717; color:#fff; }
+  ::-webkit-scrollbar{ width:10px; } ::-webkit-scrollbar-track{ background:#0c0c0e; } ::-webkit-scrollbar-thumb{ background:#2a2a2e; border-radius:8px; }
+  a{ color:inherit; text-decoration:none; }
+  @keyframes glowPulse{ 0%,100%{ opacity:.55; } 50%{ opacity:.9; } }
+  @keyframes bob{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(8px); } }
+  @keyframes marquee{ from{ transform:translateX(0); } to{ transform:translateX(-50%); } }
+  @keyframes eq{ 0%,100%{ transform:scaleY(.22); } 50%{ transform:scaleY(1); } }
+  .reveal{ opacity:0; transform:translateY(34px); transition:opacity .85s cubic-bezier(.2,.7,.2,1), transform .85s cubic-bezier(.2,.7,.2,1); will-change:opacity,transform; }
+  .reveal.in{ opacity:1; transform:none; }
+  @media (prefers-reduced-motion: reduce){
+    .reveal{ opacity:1 !important; transform:none !important; transition:none !important; }
+    .mq-track{ animation:none !important; }
+    .eq-bar{ animation:none !important; transform:scaleY(.6) !important; }
+  }
+  /* ---- responsivo ---- */
+  @media (max-width:880px){
+    .nav-text{ display:none !important; }
+    .nav-bar{ padding:14px 20px !important; }
+    .sec{ padding-left:20px !important; padding-right:20px !important; }
+    .pad-y{ padding-top:84px !important; padding-bottom:84px !important; }
+    .grid-2{ grid-template-columns:1fr !important; gap:40px !important; }
+    .grid-members{ grid-template-columns:repeat(2,1fr) !important; gap:36px 16px !important; }
+    .grid-album{ grid-template-columns:1fr !important; gap:28px !important; padding:24px !important; }
+    .album-frame{ max-width:300px; justify-self:center; }
+    .grid-singles{ grid-template-columns:1fr !important; }
+    .grid-contato{ grid-template-columns:1fr !important; gap:40px !important; }
+    .form-card{ padding:24px !important; }
+    .agenda-head{ flex-direction:column; align-items:flex-start !important; }
+    .agenda-list > a{ grid-template-columns:54px 1fr !important; gap:6px 16px !important; }
+    .agenda-list > a > span{ grid-column:1 / -1 !important; justify-self:start !important; margin-top:8px; }
+  }
+  @media (max-width:480px){
+    .grid-members{ grid-template-columns:1fr !important; }
+  }

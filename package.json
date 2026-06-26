@@ -1,0 +1,14 @@
+{
+  "name": "banda-malice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site oficial da Banda Malice — rock de Brasília",
+  "scripts": {
+    "unpack": "node scripts/unpack-bundle.js",
+    "build": "node scripts/build-site.js",
+    "serve": "npx --yes serve public -l 3000",
+    "deploy": "npm run build && firebase deploy --only hosting"
+  },
+  "keywords": ["malice", "banda", "rock", "brasilia"],
+  "license": "UNLICENSED"
+}
